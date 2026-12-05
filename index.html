@@ -725,6 +725,7 @@ const amb=[{c:.16,w:.045,l:-66,on:1},{c:.43,w:.035,l:-72,on:1},{c:.8,w:.05,l:-60
 const fmtF=p=>(2.4+p*.1).toFixed(4)+' GHz',fmtA=a=>(a<0?'−':'')+Math.abs(a).toFixed(1)+' dBm';
 function lut(v){const t=Math.min(1,Math.max(0,(v+92)/58));return[10+245*t,10+80*t*t+40*Math.max(0,t-.8)*5,11+20*t*t]}
 function drawSpec(t){
+ if(cv.clientWidth!==W||cv.clientHeight!==H||!cv.width)rs();if(!W||!H)return;
  if(!usr||t-lastMove>4000){usr=false;tgt=.5+.33*Math.sin(t/2600)+.08*Math.sin(t/900)}
  tune+=(tgt-tune)*.08;
  amb.forEach((a,k)=>{if(Math.random()<.02)a.on=a.on?0:1});
@@ -768,7 +769,7 @@ let ang=0,tracks=0,jams=0;const blips=[];
 function spawn(){blips.push({a:Math.random()*Math.PI*2,r:.32+Math.random()*.58,st:0,t:0,seen:0,drift:(Math.random()-.5)*.0016})}
 for(let i=0;i<4;i++)spawn();
 let rlast=0;
-function drawRadar(t){const dt=Math.min(50,t-(rlast||t));rlast=t;const s=RS,c=s/2,R=s*.44;ang=(ang+dt*.0016)%(Math.PI*2);
+function drawRadar(t){if(rc.clientWidth!==RS||!rc.width)rrs();if(!RS)return;const dt=Math.min(50,t-(rlast||t));rlast=t;const s=RS,c=s/2,R=s*.44;ang=(ang+dt*.0016)%(Math.PI*2);
  rx.clearRect(0,0,s,s);
  rx.strokeStyle='#26262b';rx.lineWidth=1;for(let k=1;k<=4;k++){rx.beginPath();rx.arc(c,c,R*k/4,0,7);rx.stroke()}
  rx.beginPath();rx.moveTo(c-R,c);rx.lineTo(c+R,c);rx.moveTo(c,c-R);rx.lineTo(c,c+R);rx.stroke();
