@@ -251,10 +251,6 @@ section{position:relative}
 .edu h3{margin:0;font:700 clamp(22px,2vw,28px)/1.1 var(--disp);font-stretch:106%;letter-spacing:-.025em}
 .edu p{margin:0;color:var(--mute);font-size:15px}
 .edu .yr{margin-top:auto;font:400 clamp(30px,3vw,44px)/1 var(--serif);font-style:italic;color:var(--ink)}
-.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:40px}
-.certs div{border-top:1px solid var(--line2);padding-top:14px}
-.certs b{display:block;font-weight:500;font-size:15px}
-.certs span{color:var(--dim)}
 
 /* contact */
 .contact{padding:clamp(110px,18vh,200px) 0 0;overflow:hidden}
@@ -305,8 +301,7 @@ section{position:relative}
   .specs div:nth-child(n+3){margin-top:26px}
   .edu{grid-template-columns:1fr}
   .edu article{min-height:0}
-  .certs{grid-template-columns:repeat(2,1fr)}
-  .cta{grid-template-columns:1fr}
+    .cta{grid-template-columns:1fr}
   .cta>*{min-height:130px}
   .grid8{grid-template-columns:repeat(2,1fr)}
 }
@@ -331,8 +326,7 @@ section{position:relative}
   .cards{grid-template-columns:1fr}
   .card{min-height:0}
   .tk{grid-template-columns:1fr}
-  .certs{grid-template-columns:1fr}
-  .specs b{font-size:42px}
+    .specs b{font-size:42px}
 }
 /* reduced motion (system or toggle) */
 @media (prefers-reduced-motion:reduce){html:not(.motion) *{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}}
@@ -478,7 +472,7 @@ html.still body::after{display:none}
 
       <div class="xi"><button class="xb" aria-expanded="false" data-label="Open">
         <span class="xn">03</span><span class="xc">Kent</span><span class="xr">Electrical Engineering Intern, LV design for EPC</span>
-        <span class="xt"><span class="chip c mono">Internship · Cert.</span></span><span class="xd"><b>Jun – Aug 2026</b>Dubai, UAE (JLT)</span><span class="xplus" aria-hidden="true"></span></button>
+        <span class="xt"><span class="chip mono">Internship</span></span><span class="xd"><b>Jun – Aug 2026</b>Dubai, UAE (JLT)</span><span class="xplus" aria-hidden="true"></span></button>
         <div class="xp"><div><ul>
           <li>Produced single-line diagrams and load schedules for LV distribution, from incoming supply to final circuits.</li>
           <li>Sized power cables to IEC 60364 with derating, voltage-drop and short-circuit checks, and wrote a Python tool that automated the calculations.</li>
@@ -498,7 +492,7 @@ html.still body::after{display:none}
 
       <div class="xi"><button class="xb" aria-expanded="false" data-label="Open">
         <span class="xn">05</span><span class="xc">Dabaa Gas Plant</span><span class="xr">Site Trainee, transformers, substation and drives</span>
-        <span class="xt"><span class="chip c mono">Training · Cert.</span></span><span class="xd"><b>Aug 2025</b>2 weeks · Egypt</span><span class="xplus" aria-hidden="true"></span></button>
+        <span class="xt"><span class="chip mono">Training</span></span><span class="xd"><b>Aug 2025</b>2 weeks · Egypt</span><span class="xplus" aria-hidden="true"></span></button>
         <div class="xp"><div><ul>
           <li>Studied power transformers in service: ONAN/ONAF cooling, tap changers, Buchholz and differential protection.</li>
           <li>Toured the plant substation: busbars, breakers, disconnectors, CTs/VTs and protection panels.</li>
@@ -508,7 +502,7 @@ html.still body::after{display:none}
 
       <div class="xi"><button class="xb" aria-expanded="false" data-label="Open">
         <span class="xn">06</span><span class="xc">NOSPCO</span><span class="xr">Trainee, On-Shore Training Programme</span>
-        <span class="xt"><span class="chip c mono">Training · Cert.</span></span><span class="xd"><b>Aug 2024</b>2 weeks · North Sinai</span><span class="xplus" aria-hidden="true"></span></button>
+        <span class="xt"><span class="chip mono">Training</span></span><span class="xd"><b>Aug 2024</b>2 weeks · North Sinai</span><span class="xplus" aria-hidden="true"></span></button>
         <div class="xp"><div><ul>
           <li>Trained on LV switchgear and MCCs: ACBs, contactors, protection relays and interlocks.</li>
           <li>Studied the plant DCS from field instruments and I/O to operator stations, including alarms and shutdown logic.</li>
@@ -624,12 +618,6 @@ html.still body::after{display:none}
       <article class="rise"><span class="mono">Degree</span><h3>BEng (Hons) Electrical and Electronic Engineering</h3><p>Coventry University, delivered at The Knowledge Hub Universities (TKH), Cairo.</p><span class="yr">2023 – 2027</span></article>
       <article class="rise"><span class="mono">President</span><h3>TKH Aerospace Club</h3><p>Led the club's technical projects, team, budgets and timelines, partnering with the Egyptian Space Agency (EgSA) and the Egyptian Technical Academy.</p><span class="yr">2023 – 2026</span></article>
       <article class="rise"><span class="mono">Chair</span><h3>NCIMUN Security Council</h3><p>Chaired the Security Council at NCIMUN (Model United Nations), running debate, rules of procedure and the review of draft resolutions on international peace and security.</p><span class="yr">2026 →</span></article>
-    </div>
-    <div class="certs rise">
-      <div><b>Kent internship certificate</b><span class="mono">Aug 2026</span></div>
-      <div><b>Baker Hughes internship</b><span class="mono">Aug 2026</span></div>
-      <div><b>Dabaa Gas Plant site training</b><span class="mono">Aug 2025</span></div>
-      <div><b>NOSPCO on-shore training</b><span class="mono">Aug 2024</span></div>
     </div>
   </div>
 </section>
